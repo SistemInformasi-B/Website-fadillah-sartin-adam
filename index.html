@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Scientific Number Scanner</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Contoh Scientific Notation</h2>
+
+<table>
+<tr>
+<th>Decimal notation</th>
+<th>Scientific notation</th>
+</tr>
+
+<tr><td>2</td><td>2 × 10⁰</td></tr>
+<tr><td>300</td><td>3 × 10²</td></tr>
+<tr><td>4321.768</td><td>4.321768 × 10³</td></tr>
+<tr><td>-53000</td><td>-5.3 × 10⁴</td></tr>
+<tr><td>6720000000</td><td>6.72 × 10⁹</td></tr>
+<tr><td>0.2</td><td>2 × 10⁻¹</td></tr>
+<tr><td>987</td><td>9.87 × 10²</td></tr>
+<tr><td>0.00000000751</td><td>7.51 × 10⁻⁹</td></tr>
+</table>
+
+</div>
+
+<div class="card">
+
+<h3>Buat scanner yang membaca input lalu menentukan jenis angka</h3>
+
+<input id="inputNumber" placeholder="Masukkan angka">
+<button class="run" onclick="checkNumber()">Run</button>
+
+<br>
+
+<button class="check" onclick="checkNumber()">Check</button>
+<button class="clear" onclick="clearInput()">Clear</button>
+<button class="examples" onclick="example()">Examples</button>
+<button class="copy" onclick="copyResult()">Copy Result</button>
+
+<div class="resultBox">
+<p id="result"></p>
+<p id="type"></p>
+<p id="desc"></p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
